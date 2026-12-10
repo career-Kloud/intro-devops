@@ -21,7 +21,7 @@ cd setup/terraform
 
 ```bash
 run command 
-echo "su -s" >> ~/.bashrc
+
 # make the install-terraform.sh executable
 chmod +x install.sh
 ```
@@ -38,3 +38,6 @@ git clone --depth=1 https://github.com/tfutils/tfenv.git ~/.tfenv
  tfenv ––help
  tfenv install 1.17.0
  ```
+
+ ## Check out the screen graph
+ ![App screenshot](/setup/terraform/Screenshot-setup.png)
